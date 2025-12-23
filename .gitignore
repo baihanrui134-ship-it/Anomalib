@@ -1,0 +1,13 @@
+__pycache__/
+venv/
+.env
+*.log
+.DS_Store
+a_datasets_results/
+b_datasets_results/
+model/
+results/
+datasets/b_dataset/
+datasets/c_dataset/
+datasets/mvtec_ad/
+datasets/a_dataset/results_parallel
